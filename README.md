@@ -24,6 +24,14 @@ scripts_torchvision/          # CNN / ViT baselines from torchvision
 scripts_timm/                 # Baselines from timm (ImageNet-pretrained)
 ├── train_kvasir.py           # DeiT-B, EfficientNetV2-M, PVTv2-b3, DaViT-B
 └── train_padufes.py          # same model set
+
+scripts_comparison/           # Web-scale comparison encoders: SigLIP2 and DINOv2 (--backbone siglip2|dinov2)
+├── comparison_backbones.py   # Loading, input processing and readout for both encoders
+├── train_kvasir.py           # Kvasir v1 (same split, loop and metrics as the QVE script)
+├── train_padufes.py          # PAD-UFES-20 (same patient-level split)
+├── train_medmnist.py         # MedMNIST multi-class subtasks (AutoAugment)
+├── train_chestmnist.py       # ChestMNIST (multi-label)
+├── train_liver_ncv.py        # OCT Liver: one inner or refit run of the nested cross-validation
 ```
 
 ## Setup
